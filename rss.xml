@@ -1,28 +1,31 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<rss version="2.0">
-<channel>
-  <title> zyan was here </title>
-  <link>https://www.zyanwashere.com</link>
-  <description> i like making dreams come true </description>
-
-
-
-  <!-- NEW ITEMS APPEAR ON TOP -->
-
-    <!-- <item>
-      <title> POST TITLE </title>
-      <link> LINK </link>
-      <description> DESCRIPTION </description>
-      <meida: thumbnail url="URL" width="320" height= "180" />
-      <pubDate>YYYY-MM-DD</pubDate>
-      <guid isPermaLink="false">update-YYYY-MM-DD</guid>
-    </item> -->
-
-    <item>
-      <title> the rss feed is LIVE! </title>
+  <rss version="2.0">
+    <channel>
+      <title> zyan was here </title>
       <link>https://www.zyanwashere.com</link>
-      <description> hey, did you know i have a website? if you didn't i don't blame you. i haven't used it much. this month? i got it working again! as well as adding an RSS feed. if you want to follow projects about games or videos i'm working on? i will update the website every friday - and also try to update patreon and other social media feeds. i don't touch social media much anymore, so i kind of have to force myself. sorry! </description>
-      <media:thumbnail url="2026-12-04 website RSS.png" width="320" height= "180" />
-      <pubDate>YYYY-MM-DD</pubDate>
-      <guid isPermaLink="false">update-2026-12-04</guid>
-    </item>
+      <description> i like making dreams come true </description>
+
+
+
+        <!-- NEW ITEMS APPEAR ON TOP -->
+
+        <!-- <item>
+        <title> POST TITLE </title>
+        <link> LINK </link>
+        <description> DESCRIPTION </description>
+        <media:thumbnail url="URL" width="320" height= "180"/>
+        <pubDate>YYYY-MM-DD</pubDate>
+        <guid isPermaLink="false">update-YYYY-MM-DD</guid>
+      </item> -->
+
+      <item>
+        <title> the rss feed is LIVE! </title>
+        <link>https://www.zyanwashere.com</link>
+        <description> hey, did you know i have a website? if you didn't i don't blame you. i haven't used it much. this month? i got it working again! as well as adding an RSS feed. if you want to follow projects about games or videos i'm working on? i will update the website every friday - and also try to update patreon and other social media feeds. i don't touch social media much anymore, so i kind of have to force myself. sorry! </description>
+        <media:thumbnail url="2026-12-04 website RSS.png" width="320" height= "180"/>
+        <pubDate>YYYY-MM-DD</pubDate>
+        <guid isPermaLink="false">update-2026-12-04</guid>
+      </item>
+    </channel>
+  </rss>
+</<?xml version="1.0" encoding="UTF-8"?>
