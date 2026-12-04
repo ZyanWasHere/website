@@ -18,23 +18,20 @@
 }
 
 
+/* AFFECTS THE ENTIRE PAGE */
 
-
-
-
-
-/* pc */
-@media (min-width: 1000px)
+html
 {
-  html
-  {
-    font-family: var(--font);
-    display: block;
-    background-color: var(--dark1);
-    margin: auto;
-    max-width: 800px;
-    line-height: 1.25;
-  }
+  background-color: var(--dark1);
+  max-width: 1000px;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+  font-size: var(--text-pc);
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--gray1);
+}
+
+/* "NAVBAR" OPTIONS */
 
   .header
   {
@@ -48,34 +45,24 @@
     height: 8rem;
   }
 
-  .navbar
+  /* TABLE SETTINGS */
+  /* the table has to be up here or else it doesn't work */
+  /* something overpowers it. i'm stupid. TOO BAD! */
+
+  table, td, th
   {
+    border: 1px solid var(--gray2);
     background-color: var(--dark2);
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
-    overflow: hidden;
+    padding: 5px;
   }
 
-  .navbar li
+  table
   {
-    float: left;
+    border-collapse: collapse;
+    width: 100%;
   }
 
-  .navbar a
-  {
-    color: var(--highlight1);
-    display: block;
-    padding: 14px 16px;
-    text-align: center;
-    text-decoration: none;
-  }
-
-  .navbar a:hover
-  {
-    background-color: var(--dark1);
-    color: var(--highlight2);
-  }
+/* BODY OPTIONS */
 
   h1, h2
   {
@@ -106,94 +93,19 @@
   }
 
   img {
-    width: 800px;
     max-width: 100%;
   }
 
+  img:hover {
+  transform: rotate(2deg);
+}
+
+/* IM STUPID THIS SUCKS. DONT USE THIS */
+/* IF YOU WANT TO DISPLAY CODE... */
+/* TOO BAD! */
   code, blockquote
   {
     border: 1.5px solid var(--gray2);
-    font-size: var(--text-pc);
-    font-style: italic;
-    background-color: var(--dark2);
-    color: var(--gray2);
-
-    max-width: 100%;
-    white-space: pre-wrap;
-    display: block;
-    padding: 10px;
-    margin: 0;
-  }
-}
-
-
-
-
-/* mobile */
-@media (max-width: 1000px)
-{
-  html
-  {
-    font-family: var(--font);
-    display: block;
-    background-color: var(--dark1);
-    margin: auto;
-    max-width: 800px;
-  }
-
-  .header
-  {
-        padding: 2rem;
-        text-align: center;
-  }
-
-  .logo
-  {
-    width: 8rem;
-    height: 8rem;
-  }
-
-  .navbar
-  {
-    display: none;
-  }
-
-  h1, h2
-  {
-    color: var(--gray1);
-  }
-
-  p
-  {
-    font-size: var(--text-mobile);
-    color: var(--gray2);
-    white-space: pre-wrap;
-  }
-
-    li
-    {
-      font-size: var(--text-mobile);
-      color: var(--gray2);
-    }
-
-  a {
-    color: var(--highlight1);
-    text-decoration: none;
-  }
-
-  a:hover {
-    color: var(--highlight2);
-    text-decoration: underline;
-  }
-
-  img {
-    width: 800px;
-    max-width: 100%;
-  }
-
-  code, blockquote
-  {
-    border: 1.5px solid #CCCCCC;
     font-size: var(--text-pc);
     font-style: italic;
     background-color: var(--dark2);
