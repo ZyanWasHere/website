@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-  <rss version="2.0">
+  <rss version="2.0" xmlns:media="http://yahoo.com">
     <channel>
       <title> zyan was here </title>
       <link>https://www.zyanwashere.com</link>
